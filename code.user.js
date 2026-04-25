@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Uploadeurs Externes pour Nanachan + embed Catbox
+// @name         Nanachan-ImageUpload
 // @version      1
 // @description  Uploadeurs Externes pour Nanachan + embed Catbox
 // @match        https://nanachannel.moe/*
