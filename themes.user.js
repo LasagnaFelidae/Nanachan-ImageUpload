@@ -91,6 +91,9 @@
             "--dropdown-menu-bg": "#feffee",
             "--dropdown-item-hover" : "#ede0d6",
 
+            "--tag-selected-bg": "#a9d2f0aa",
+            "--tag-background-color": "#feffee00",
+
             "--topic-color-1": "#feffee",
             "--topic-color-2": "#ede0d6",
             "--topic-title-color" :"#0f0c5d",
@@ -134,7 +137,8 @@
             "--post-ref-author": "#117743",
             "--post-ref-border": "#d6daf0",
 
-            "--tag-selected-bg": "#9988ee",
+            "--tag-selected-bg": "#a9d2f0aa",
+            "--tag-background-color": "#9988ee00",
 
             "--topic-color-1": "#eef2ff",
             "--topic-color-2": "#d6daf0",
