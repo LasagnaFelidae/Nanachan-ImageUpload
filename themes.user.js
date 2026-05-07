@@ -59,6 +59,7 @@
             "--button-color": "#6a0005",
             "--dark-button-color": "#6a0005",
             "--link-color": "#190080",
+            "--link-color-hover": "red",
 
 
             "--menu-btn-color": "#6a0005",
@@ -84,6 +85,10 @@
             "--post-ref-border": "#ede0d6",
 
             "--tag-selected-bg": "#eeaa88",
+            "--unread-notification" :"#a9d2f077",
+            "--post-highlight" :"#a9d2f055",
+            "--dropdown-menu-bg": "#feffee",
+            "--dropdown-item-hover" : "#ede0d6",
 
             "--topic-color-1": "#feffee",
             "--topic-color-2": "#ede0d6",
@@ -112,6 +117,11 @@
             "--tool-color" : "#9988ee",
             "--nana-background-color": "#eef2ff",
             "--container-color": "#d6daf0",
+
+            "--dropdown-menu-bg": "#eef2ff",
+            "--unread-notification" :"#a9d2f077",
+            "--post-highlight" :"#a9d2f055",
+            "--dropdown-item-hover" : "#d6daf0",
 
             "--username-color" : "#117743",
             "--post-hover-color": "rgb(45, 45, 55)",
@@ -171,8 +181,12 @@
             color: var(--link-color);
             text-decoration: underline;
         }
-        .numero, .post-ref, .post-ref-numero {
+        .notification-item, .numero, .post-ref, .post-ref-numero {
             color: var(--link-color) !important;
+            text-decoration: underline !important;
+        }
+        .notification-item:hover, .numero:hover, .post-ref:hover, .post-ref-numero:hover {
+            color: var(--link-color-hover) !important;
             text-decoration: underline !important;
         }
 
@@ -265,6 +279,10 @@
             "--username-color",
             "--topic-title-color",
             "--topic-title-hover-color",
+            "--unred-notification",
+            "--dropdown-item-hover",
+            "--container-color",
+            "--post-highlight",
         ];
         for (const v of vars) {
             document.documentElement.style.removeProperty(v);
