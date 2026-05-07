@@ -58,13 +58,14 @@
             "--line-color": "#eeaa88",
             "--button-color": "#6a0005",
             "--dark-button-color": "#6a0005",
-            "--link-color": "#190080",
+            "--link-color": "#0f0c5d",
             "--link-color-hover": "red",
 
-
-            "--menu-btn-color": "#6a0005",
+            "--menu-btn-color": "#0f0c5d",
+            "--menu-btn-color-hover": "red",
 
             "--text-color": "#6a0005",
+            "--dropdown-text-color" : "#6a0005",
             "--button-text-color" : "#fff",
 
             "--input-background-color" : "#fff",
@@ -107,9 +108,11 @@
             "--link-hover-color": "red",
             "--op-badge-color" : "#190080",
 
-            "--menu-btn-color": "#b7c5d9",
+            "--menu-btn-color": "#0f0c5d",
+            "--menu-btn-color-hover": "red",
 
             "--text-color": "#000",
+            "--dropdown-text-color" : "#000",
             "--button-text-color" : "#ffffff",
 
             "--input-background-color" : "#fff",
